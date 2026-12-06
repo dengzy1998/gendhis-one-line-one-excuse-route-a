@@ -1,0 +1,1 @@
+The build failed gate 7 of 9 at 2:13 a.m. because one checkbox was unchecked, so the game waits 30 days for the next gate window to open.
